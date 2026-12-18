@@ -10,11 +10,11 @@ import {
 
 // static data outside component to prevent re-creation
 const ROLES = [
-  "MERN Stack Developer",
   "Full-Stack Developer",
+  "MERN Stack Developer",
+  "AI Agents & Automation Builder",
   "React & Next.js Specialist",
-  "Frontend Engineer",
-  "AI-Assisted Workflow Expert"
+  "Node.js & REST API Developer"
 ];
 
 const Hero = ({ isDarkMode = true }) => {
@@ -127,7 +127,7 @@ const Hero = ({ isDarkMode = true }) => {
 
           {/* Bio Description */}
           <p className="max-w-xl text-slate-600 dark:text-slate-400 text-xs sm:text-sm leading-relaxed font-normal">
-            CSE Graduate & <strong className="text-slate-900 dark:text-slate-200 font-semibold">Frontend-focused MERN Stack Developer</strong> specializing in building fast, scalable, and responsive web applications using <strong className="text-slate-900 dark:text-slate-200 font-semibold">React.js</strong>, <strong className="text-slate-900 dark:text-slate-200 font-semibold">Next.js</strong>, and modern API architectures. Passionate about writing clean code, optimizing UX, and leveraging <strong className="text-slate-900 dark:text-slate-200 font-semibold">AI-assisted workflows</strong> to build robust, high-performance solutions.
+            CSE Graduate (AI Major) & <strong className="text-slate-900 dark:text-slate-200 font-semibold">Full-Stack Developer</strong> specializing in building fast, scalable web applications using <strong className="text-slate-900 dark:text-slate-200 font-semibold">React.js, Next.js, Node.js, Express.js, MongoDB</strong>, and <strong className="text-slate-900 dark:text-slate-200 font-semibold">Python/Django</strong>. Experienced in REST API architecture, Firebase Auth, and building <strong className="text-slate-900 dark:text-slate-200 font-semibold">AI agents & automation</strong> workflows into real-world platforms.
           </p>
 
           {/* Dynamic Impact Metrics Cards */}
@@ -157,7 +157,7 @@ const Hero = ({ isDarkMode = true }) => {
                 <span>Specialization</span>
               </div>
               <span className="text-xs sm:text-sm font-bold font-sans text-slate-900 dark:text-slate-100 pl-5 tracking-wide">
-                MERN & Next.js
+                Full-Stack & AI
               </span>
             </div>
 

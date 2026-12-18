@@ -48,6 +48,8 @@ const Skills = ({ isDarkMode = true }) => {
         { name: "Node.js", detail: "REST APIs & Async Middleware", featured: true },
         { name: "Express.js", detail: "Routing, Controllers, Auth", featured: true },
         { name: "MongoDB", detail: "Mongoose Schema, Aggregations", featured: true },
+        { name: "Django", detail: "Models, Views, Form Processing", featured: true },
+        { name: "Django REST Framework", detail: "Serializers & API Endpoints" },
         { name: "PostgreSQL", detail: "Relational Queries & Schemas" },
         { name: "Firebase Admin", detail: "Authentication, SDK, Firestore Rules" },
         { name: "RESTful APIs", detail: "Clean Endpoints & API Architecture", featured: true }
@@ -64,7 +66,7 @@ const Skills = ({ isDarkMode = true }) => {
       skills: [
         { name: "C++", detail: "STL, Problem Solving" },
         { name: "Java", detail: "Object Oriented Foundations" },
-        { name: "Python", detail: "Scripting & Analytics" },
+        { name: "Python", detail: "Scripting, Django & Analytics", featured: true },
         { name: "Data Structures", detail: "Trees, Graphs, Queues, Hash Tables", featured: true },
         { name: "Algorithms", detail: "Dynamic Programming, Greedy, Sorting", featured: true },
         { name: "OOP Principles", detail: "Modular Architecture & Clean Code" }
@@ -79,11 +81,14 @@ const Skills = ({ isDarkMode = true }) => {
       iconBg: "bg-purple-50 dark:bg-purple-950/80 text-purple-700 dark:text-purple-400 border-purple-200 dark:border-purple-500/30",
       dotColor: "bg-purple-500 dark:bg-purple-400",
       skills: [
+        { name: "AI Agents", detail: "Autonomous Workflows & Tool Calling", featured: true },
+        { name: "AI Automation", detail: "Workflow Automation & API Chaining", featured: true },
+        { name: "LLM API Integration", detail: "Gemini, Groq & AI Chatbots", featured: true },
+        { name: "AI Prompt Eng.", detail: "LLM Workflows & Prompt Optimization", featured: true },
         { name: "Research Design", detail: "Academic Writing & Research Methodology", featured: true },
         { name: "Machine Learning", detail: "Model Evaluation, Training & Tuning" },
         { name: "Supervised Learning", detail: "Classification & Regression Tasks" },
-        { name: "Ensemble Models", detail: "Random Forest, XGBoost Implementation" },
-        { name: "AI Prompt Eng.", detail: "LLM Workflows & Prompt Optimization", featured: true }
+        { name: "Ensemble Models", detail: "Random Forest, XGBoost Implementation" }
       ]
     },
     {
@@ -95,8 +100,8 @@ const Skills = ({ isDarkMode = true }) => {
       iconBg: "bg-sky-50 dark:bg-sky-950/80 text-sky-700 dark:text-sky-400 border-sky-200 dark:border-sky-500/30",
       dotColor: "bg-sky-500 dark:bg-sky-400",
       skills: [
+        { name: "Vercel", detail: "Full-Stack & Next.js Production Deploy", featured: true },
         { name: "GitHub Pages", detail: "Automated Deployment & Gh-pages Scripts", featured: true },
-        { name: "Vercel", detail: "Next.js Production Deployment" },
         { name: "Netlify", detail: "CI/CD Auto Builds & Environment Config" },
         { name: "Firebase Hosting", detail: "SSL, Custom Domain Configuration" },
         { name: "Linux / CLI", detail: "Bash Scripting & Terminal Workflows" },

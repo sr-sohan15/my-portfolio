@@ -4,7 +4,7 @@ import { X, Download, ExternalLink, FileText } from 'lucide-react';
 const ResumeModal = ({ isOpen, onClose, isDarkMode = true }) => {
   if (!isOpen) return null;
 
-  const resumeUrl = `${import.meta.env.BASE_URL}Resume.pdf`;
+const resumeUrl = `${import.meta.env.BASE_URL}${encodeURIComponent('Md. Saidur Rahman Sohan Resume.pdf')}`;
 
   return (
     <div className="fixed inset-0 z-[99999] flex items-center justify-center p-3 sm:p-6 bg-slate-900/60 dark:bg-slate-950/80 backdrop-blur-md transition-opacity duration-300">
